@@ -65,4 +65,29 @@ Step 2):
 python pathoscope.py LIB -genomeFile nt_ti.fa -taxonIds 10239 --subTax
 -outPre x virus
 ```
- is approach will render a  le with sequence data for viruses just as the one generated above using a MySQL database. However, downstream your report won’t have all the organismal information as it would by using a database. Let’s see how to set up a ready-to-use database.
+This approach will render a file with sequence data for viruses just as the one generated above using a MySQL database. However, downstream your report won’t have all the organismal information as it would by using a database. Let’s see how to set up a ready-to-use database.
+
+2.3 How to setup a MySQL database
+To make things more amenable, we provide a curated version of the nt GenBank database (as of OCT2013) as a MySQL database. Please go to our website and download pathodb.sql (ftp://pathoscope.bumc. bu.edu/data/pathodb.sql.gz). Make sure you have MySQL and python package MySQLdb up and running, then simply follow the instructions below:
+From the terminal:
+```
+mysql -u root -p
+<Enter root password>
+create DATABASE pathodb;
+create user pathoscope;
+grant all privileges on pathodb.* to pathoscope@”localhost” identi ed by
+‘johnsonlab’;
+flush privileges;
+```
+And then...
+```
+mysql -u pathoscope -p pathodb < pathodb.sql
+<Enter the following password when asked>
+johnsonlab
+```
+So when you use the PathoLib you should provide your database credentials as follows...
+```
+python pathoscope.py LIB -genomeFile ../data/nt.fasta -taxonIds 10239
+--subTax -dbhost localhost -dbuser pathoscope -dbpasswd johnsonlab -out-
+Pre x virus_sql
+```
