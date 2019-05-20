@@ -1,3 +1,6 @@
+Test PathoScope and quick example
+========
+
 1. Change directory to pathoscope/pathomap/bowtie2wrapper/unittest and simply run `python testBowtie2Wrap.py`
 2. Change directory to “pathoscope/pathoid/unittest” and simply run `python testPathoID.py`
  
