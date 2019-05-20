@@ -2,7 +2,7 @@
 
 ## 0. Introduction and authors
 * [Introduction](https://github.com/PathoScope/PathoScope/wiki/Introduction)
-* [License: GNU-GPL](https://github.com/PathoScope/PathoScope/wiki/License)
+* [License: GNU-GPL](https://github.com/PathoScope/PathoScope/wiki/License: GNU-GPL)
 * [Support and Contact](https://github.com/PathoScope/PathoScope/wiki/Support)
 * [References](https://github.com/PathoScope/PathoScope/wiki/References)
 * [Citation](https://github.com/PathoScope/PathoScope/wiki/Citation)
