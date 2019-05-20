@@ -1,6 +1,8 @@
-# PathoScope 2.0 tutorial
-==========
+PathoScope 2.0 tutorial
+===========
 _Updated May 2019_
+
+
 
 ### Pathoscope: Species identification and strain attribution with unassembled sequencing data
 
