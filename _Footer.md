@@ -2,4 +2,11 @@
 
 ## 0. Introduction and authors
 * [Introduction](https://github.com/PathoScope/PathoScope/wiki/Introduction)
-* [Authors](
+* [License: GNU-GPL](https://github.com/PathoScope/PathoScope/wiki/License)
+* [Support and Contact](https://github.com/PathoScope/PathoScope/wiki/Support)
+* [References](https://github.com/PathoScope/PathoScope/wiki/References)
+* [Citation](https://github.com/PathoScope/PathoScope/wiki/Citation)
+## 1. [Installation](https://github.com/PathoScope/PathoScope/wiki/Installation)
+## 2. [Testing installation](https://github.com/PathoScope/PathoScope/wiki/Testing_Installation)
+## 3. [PathoQC](https://github.com/PathoScope/PathoScope/wiki/PathoQC)
+## 4. [Output TSV file format](https://github.com/PathoScope/PathoScope/wiki/Output)
