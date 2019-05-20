@@ -10,3 +10,7 @@
 #### 2. [Testing installation](https://github.com/PathoScope/PathoScope/wiki/Testing-Installation)
 #### 3. [PathoQC](https://github.com/PathoScope/PathoScope/wiki/PathoQC)
 #### 4. [Output TSV file format](https://github.com/PathoScope/PathoScope/wiki/Output)
+#### 5. From 2014 pdf tutorial
+* [Quick Start](https://github.com/PathoScope/PathoScope/wiki/Quick-Start)
+* [Test PathoScope and quick example](https://github.com/PathoScope/PathoScope/wiki/Test-Pathoscope)
+* [Step-by-step example](https://github.com/PathoScope/PathoScope/wiki/Example)
