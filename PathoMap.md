@@ -5,7 +5,7 @@ This computational subtraction mapping approach starts by building genome indice
 
 ### Diagram 2:
 
-![](https://github.com/rebeclem/Meni_fecal/blob/master/patho_fig8.png)
+![](https://github.com/PathoScope/PathoScope/blob/master/images/patho_fig8.png)
 
 As we stated previously, we will be using reads derived from a Titi Monkey outbreak of unknown viral origin (Chen et al. 2012). Here, we are asking what kind of virus is likely responsible for the outbreak by mapping all the reads against our target library.  is library contains all the sequence data from GenBank under the virus taxonomy ID and it was obtained using PathoScope’s library module. Originally, the authors didn’t know the etiologic agent of the outbreak. Our case is different because we have included the culprit’s genome in the target library. Let’s see how it goes.
 
@@ -13,7 +13,7 @@ First, let’s map the reads from SRR167721 to our Target library...
 ```
 python pathoscope.py MAP -U ../data/SRR167721.fastq -targetRefFiles viral -filterRefFiles human.fa,phix174.fa  -outDir ../results -outAlign SRR167721.sam  -expTag tutorial
 ```
-![](https://github.com/rebeclem/Meni_fecal/blob/master/patho_fig9.png)
+![](https://github.com/PathoScope/PathoScope/blob/master/images/patho_fig9.png)
 
 Let’s dissect the process. We told PathoMap that our input file is SRR167721.fastq (-U), we indicated our Target and Filter files (-targetRefFiles, -filterRefFiles), and output directory (-outDir), filename (-outAlign) and experiment tag (-expTag). PathoMap is designed so that you could ‘enter’ it at any point. For example, if you already have indices built, you could simply specify their prefixes (-targetIndexPrefixes, -filterIndexPre xes), or if you already have alignment  les (sam) for your data against Target and Filter libraries you could start from there as well (-targetAlignFiles, -filterAlignFiles).
 
