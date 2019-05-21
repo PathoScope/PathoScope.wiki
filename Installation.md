@@ -1,5 +1,7 @@
 #### 1A. Pathoscope Installation (conda)
 
+[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/pathoscope/README.html)
+
 Recommended installation method is using [**Bioconda**](https://bioconda.github.io). See documentation to activate Bioconda channel.
 
 To create a new conda environment including PathoScope:
@@ -37,7 +39,7 @@ simply run `python install.py`, which will use ez_setup.py to bootstrap the righ
 
 #### 2. Testing installation
 
-Simply run `pathoscope -h` after installation as above or  
+Change directory to where you extracted the package and simply run `pathoscope -h` after installation as above or  
 `python pathoscope/pathoscope2.py -h` for top level usage information.
 
 - Run `pathoscope LIB -h` for detailed usage information to run patholib.
@@ -53,16 +55,3 @@ There are also some unit tests for testing the validity of the functions.
 - Change directory to `pathoscope/pathoid/unittest` and simply run `python testPathoID.py`.
 
 Note: since NCBI is migrating from GI to TI taxon ids one should use the following script https://github.com/microgenomics/pasteTaxID to convert the ids prior to running the LIB command. 
-
-If you can’t wait to start using PathoScope here are directions to get you started right away:
-
-0. Make sure you have Python 2.7.3 or higher installed and added to your PATH variable. 
-
-3. Change directory to where you extracted the package and simply run:
-```
-python pathoscope/pathoscope.py -h    #General top level usage information
-python pathoscope/pathoscope.py LIB -h    #Usage information for LIBrary module
-python pathoscope/pathoscope.py MAP -h    #Usage information for MAPping module
-python pathoscope/pathoscope.py ID -h    #Usage information for IDenti cation module
-python pathoscope/pathoscope.py REP -h   #Usage information for REPort module
-
