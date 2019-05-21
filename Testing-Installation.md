@@ -1,7 +1,6 @@
 #### 2. Testing installation
 
-Change directory to where you extracted the package and simply run `pathoscope -h` after installation as above or  
-`python pathoscope/pathoscope2.py -h` for top level usage information.
+Change directory to where you extracted the package and simply run `pathoscope -h` after installation as above or `python pathoscope/pathoscope2.py -h` for top level usage information.
 
 - Run `pathoscope LIB -h` for detailed usage information to run patholib.
 - Run `pathoscope MAP -h` for detailed usage information to run pathomap.
