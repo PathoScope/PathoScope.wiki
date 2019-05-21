@@ -23,9 +23,9 @@ conda install pathoscope
 
 1B.1 Prerequisite: Need to have python 2.7.3 or later version installed and add python to your PATH variable (Usually already done as part of python installation). Alternatively, you could use an older version of Python provided that you install the [argparse module](https://pypi.python.org/pypi/argparse)
 
-1. Go to [http://sourceforge.net/projects/pathoscope/](http://sourceforge.net/projects/pathoscope/) and download the latest version of PathoScope 
+1. Go to [http://sourceforge.net/projects/pathoscope/](http://sourceforge.net/projects/pathoscope/) and download an older version of PathoScope 
 
-2. Change directory to your download folder and extract the compressed  le, e.g.,
+2. Change directory to your download folder and extract the compressed file, e.g.,
 ```
 tar xvf pathoscope_2.0.tar.gz
 ```
