@@ -2,7 +2,7 @@ PathoScope 2.0 tutorial
 ===========
 _Updated May 2019_
 
-![](https://github.com/rebeclem/Meni_fecal/blob/master/patho_fig1.png)
+![](https://github.com/PathoScope/PathoScope/blob/master/images/patho_fig1.png)
 
 ### Pathoscope: Species identification and strain attribution with unassembled sequencing data
 
