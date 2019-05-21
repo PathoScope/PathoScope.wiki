@@ -13,7 +13,7 @@
 #### 5. From 2014 pdf tutorial
 * [Quick Start](https://github.com/PathoScope/PathoScope/wiki/Quick-Start)
 * [Test PathoScope and quick example](https://github.com/PathoScope/PathoScope/wiki/Test-Pathoscope)
-* [Step-by-step example](https://github.com/PathoScope/PathoScope/wiki/Example)
+* Step-by-step example
 i. [Make sure you have all the ingredients](https://github.com/PathoScope/PathoScope/wiki/Ingredients)
  ii. [Let’s build your library](https://github.com/PathoScope/PathoScope/wiki/Building-Library)
  iii. [The PathoMap module](https://github.com/PathoScope/PathoScope/wiki/PathoMap)
