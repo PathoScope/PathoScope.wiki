@@ -6,8 +6,9 @@
 * [Support and Contact](https://github.com/PathoScope/PathoScope/wiki/Support)
 * [References](https://github.com/PathoScope/PathoScope/wiki/References)
 * [Citation](https://github.com/PathoScope/PathoScope/wiki/Citation)
-#### 1. [Installation](https://github.com/PathoScope/PathoScope/wiki/Installation)
-#### 2. [PathoQC](https://github.com/PathoScope/PathoScope/wiki/PathoQC)
+#### 1. Installation
+* [Installing Pathoscope](https://github.com/PathoScope/PathoScope/wiki/Installation)
+* [Testing Installation](https://github.com/PathoScope/PathoScope/wiki/Testing-Installation)
 #### 3. [Output TSV file format](https://github.com/PathoScope/PathoScope/wiki/Output)
 #### 4. Step-by-step example
 * [Make sure you have all the ingredients](https://github.com/PathoScope/PathoScope/wiki/Ingredients)
