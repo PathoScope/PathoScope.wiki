@@ -15,5 +15,5 @@
 * [The PathoMap module](https://github.com/PathoScope/PathoScope/wiki/PathoMap)
 * [The PathoID module](https://github.com/PathoScope/PathoScope/wiki/PathoID)
 * [PathoReport](https://github.com/PathoScope/PathoScope/wiki/PathoReport)
-* [Optional modules](https://github.com/PathoScope/PathoScope/wiki/Optional-Modules)
+* [PathoQC and optional modules](https://github.com/PathoScope/PathoScope/wiki/Optional-Modules)
 * [Run Times](https://github.com/PathoScope/PathoScope/wiki/Run-Times)
