@@ -54,7 +54,7 @@ python pathoscope.py LIB -genomeFile ../data/nt.fasta -taxonIds 10239 --subTax -
 Note that in the command line above (--subTax) the extra hyphen is not a typo.
 
 Again, we are asking PathoLib to look into nt.fasta for all sequences whose taxon ID is 10239 (virus), including all the subtending taxonomies according to NCBI’s taxonomy tree (--subTax) and create a file with the pre x ‘viral’. On the backend, PathoLib is going to remotely connect to NCBI and download taxonomy information to link GI numbers (present in fasta entries within nt.fasta) to taxon ID numbers (TI) and thus be able to select sequence data according to the user’s preferences.
-![](https://github.com/rebeclem/Meni_fecal/blob/master/patho_fig5.png)
+![](https://github.com/rebeclem/Meni_fecal/blob/master/patho_fig7.png)
 
 Bear in mind that executing PathoLib can be memory intensive. In order to search the entire GenBank nucleo- tide database for the taxon IDs you’d like to use for PathoMap, you’d need to allocate something around 6 GB of RAM to PathoLib.
 You could decrease memory requirements by using a 2-step approach where 1) you prepend taxIDs to all nt.fasta entries and 2) then you select sequences from the resulting file. Step 1) will be a one time step that you can use
