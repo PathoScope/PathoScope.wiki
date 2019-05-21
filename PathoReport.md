@@ -1,3 +1,4 @@
+## 5. The PathoReport Module
 This module will make use of the inferences from PathoID combined to organismal information from MySQL database to produce rich XML reports. Just check out PathoReport options by issuing:
 ```
 python pathoscope.py REP -h
