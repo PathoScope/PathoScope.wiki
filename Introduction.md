@@ -6,4 +6,4 @@ The key difference of the PathoScope approach against others lies in its Bayesia
 
 ## Diagram 1: 
 
-![](https://github.com/rebeclem/Meni_fecal/blob/master/patho_fig2.png)
+![](https://github.com/PathoScope/PathoScope/blob/master/images/patho_fig2.png)
