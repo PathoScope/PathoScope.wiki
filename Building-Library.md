@@ -13,7 +13,7 @@ mkdir library
 cd pathoscope
 python pathoscope.py LIB -h
 ```
-![](https://github.com/rebeclem/Meni_fecal/blob/master/patho_fig5.png)
+![](https://github.com/PathoScope/PathoScope/blob/master/images/patho_fig5.png)
 
 You have two ways of running PathoLib. 
 
@@ -30,7 +30,7 @@ cd data
 wget ftp://ftp.ncbi.nih.gov/blast/db/FASTA/nt.gz
 gunzip -dc nt.gz > nt.fasta
 ```
-![](https://github.com/rebeclem/Meni_fecal/blob/master/patho_fig6.png)
+![](https://github.com/PathoScope/PathoScope/blob/master/images/patho_fig6.png)
 
 Now, you should have a file named nt.fasta within the pathoscope2/data directory. Our next step is collecting sequence data that matches viruses (Taxonomy ID 10239) so that we create a _target library_.
 ### 2.1 Let’s try using a MySQL database first (OPTIONAL)...
@@ -54,7 +54,8 @@ python pathoscope.py LIB -genomeFile ../data/nt.fasta -taxonIds 10239 --subTax -
 Note that in the command line above (--subTax) the extra hyphen is not a typo.
 
 Again, we are asking PathoLib to look into nt.fasta for all sequences whose taxon ID is 10239 (virus), including all the subtending taxonomies according to NCBI’s taxonomy tree (--subTax) and create a file with the pre x ‘viral’. On the backend, PathoLib is going to remotely connect to NCBI and download taxonomy information to link GI numbers (present in fasta entries within nt.fasta) to taxon ID numbers (TI) and thus be able to select sequence data according to the user’s preferences.
-![](https://github.com/rebeclem/Meni_fecal/blob/master/patho_fig7.png)
+
+![](https://github.com/PathoScope/PathoScope/blob/master/images/patho_fig7.png)
 
 Bear in mind that executing PathoLib can be memory intensive. In order to search the entire GenBank nucleo- tide database for the taxon IDs you’d like to use for PathoMap, you’d need to allocate something around 6 GB of RAM to PathoLib.
 You could decrease memory requirements by using a 2-step approach where 1) you prepend taxIDs to all nt.fasta entries and 2) then you select sequences from the resulting file. Step 1) will be a one time step that you can use
