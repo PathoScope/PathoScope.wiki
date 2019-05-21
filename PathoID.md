@@ -1,6 +1,6 @@
 ## 4. The PathoID module 
 ### Diagram 3:
-![](https://github.com/rebeclem/Meni_fecal/blob/master/patho_fig10.png)
+![](https://github.com/PathoScope/PathoScope/blob/master/images/patho_fig10.png)
          
 The PathoID module is the core of the PathoScope pipeline. We have seen dramatic increases in specificity and sensitivity due to PathoID Bayesian read reassignment model (Francis et al. 2013) over other methods. The key is to identify reads with unique alignments and use them to guide the reassignment of reads with ambiguous alignments (diagram 3). 
 
@@ -8,13 +8,13 @@ Let’s try PathoID with our file SRR167721.sam generated previously with PathoM
 ```
 $ python pathoscope.py ID -alignFile ../results/SRR167721.sam -fileType sam -outDir ../results -expTag tutorial
 ``` 
-![](https://github.com/rebeclem/Meni_fecal/blob/master/patho_fig11.png)    
+![](https://github.com/PathoScope/PathoScope/blob/master/images/patho_fig11.png)    
               
 PathoID is parsing SRR167721.sam and using an Expectation-Maximization (EM) algorithm to search for the best parameter estimates (Maximum a posteriori; MAP) for the proportion of mapped reads (pi; theta). PathoID prior distributions and starting values are meant to work for most situations, however, you could use the arguments -piPrior and -thetaPrior to modify these. Also, to control the parameters of the EM algorithm you could do so by using -emEpsilon, -maxIter, and -scoreCutoff options.
 
 Let’s look at our outfile from PathoID. Go ahead and open tutorial-sam-report.tsv in a text editor or spreadsheet software.
 
-![](https://github.com/rebeclem/Meni_fecal/blob/master/patho_fig12.png)
+![](https://github.com/PathoScope/PathoScope/blob/master/images/patho_fig12.png)
      
 The first row in this file tells you how many reads were aligned and how many genomes were mapped. In our example above, you can see that 69,621 reads (out of 12.4 Million; 0.56%) mapped 2,156 genomes. Then, from row 2 down you have a ranking of hits ordered ascendingly according to the proportion of mapped reads (Final Guess).
 
