@@ -1,3 +1,3 @@
-7. Run Times
-Run times will obviously vary according to the computer power of the machine one’s using. In this tutorial, we have used a MacPro Mid 2010, 2 x 2.4 GHz Quad-Core Intel Xeon, 48 GB 1066 MHz DDR3 ECC, on OS X 10.9 Mavericks.  e runtime for PathoLib was < 45 minutes, PathoMap ~30 minutes, and PathoID < 5 minutes. We have randomly subsampled the original fastq  le from 12.4 million to 12.4 thousand reads (available here), so that it’ll take only 10 minutes the entire process and you still get to practice.
+## 7. Run Times
+Run times will obviously vary according to the computer power of the machine one’s using. In this tutorial, we have used a MacPro Mid 2010, 2 x 2.4 GHz Quad-Core Intel Xeon, 48 GB 1066 MHz DDR3 ECC, on OS X 10.9 Mavericks. The runtime for PathoLib was < 45 minutes, PathoMap ~30 minutes, and PathoID < 5 minutes. We have randomly subsampled the original fastq file from 12.4 million to 12.4 thousand reads (available here), so that it’ll take only 10 minutes the entire process and you still get to practice.
     
