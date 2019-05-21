@@ -56,7 +56,7 @@ There are also some unit tests for testing the validity of the functions.
 
 Note: since NCBI is migrating from GI to TI taxon ids one should use the following script https://github.com/microgenomics/pasteTaxID to convert the ids prior to running the LIB command. 
 
-There is a sample alignment  file called [MAP_3852_align.sam](MAP_3852_align.sam) that is included with this package in the example folder to test PathoID and PathoReport modules.
+There is a sample alignment  file called `MAP_3852_align.sam` that is included with this package in the example folder to test PathoID and PathoReport modules.
 
 3. Generate TSV(Tab Separated Value) file Report that can be opened in Excel and an updated alignment file: 
 ```
